@@ -25,7 +25,6 @@ import java.util.Map;
  * @version 1.0
  */
 @Tag(name = "Autenticación", description = "Operaciones de registro, login y refresh JWT")
-@CrossOrigin("*")
 @RestController
 @RequestMapping("/auth")
 public class UserController {
